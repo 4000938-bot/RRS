@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Поддержка лексики английского языка</title>
+    <link>https://example.com</link>
+    <description>Начало упражнений по английской лексике на базе словаря 3000 слов</description>
+    <language>ru</language>
+    <pubDate>Sat, 19 Dec 2026 10:31:07 -0500</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:31:07 -0500</lastBuildDate>
+    <item>
+      <title>1. Местоимения: Я — I, Me [ай, ми]; Ты — You [ю]</title>
+      <link>https://example.com</link>
+      <description>1. Местоимения: Он — He [хи]; Она — She [ши]</description>
+      <pubDate>Sun, 20 Dec 2026 10:30:06 -0500</pubDate>
+      <guid>https://example.com</guid>
+    </item>
+  </channel>
+</rss>
